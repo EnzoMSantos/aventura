@@ -1,0 +1,75 @@
+export default {
+  chegada: [
+    ['narrador', 'Você finalmente chegou à entrada da floresta encantada.'],
+    ['duda', 'Tá, e onde fica a comida?'],
+    ['narrador', 'Você poderia ao menos demonstrar um pouco de entusiasmo?'],
+    ['duda', 'Não.', 'tedio'],
+    ['narrador', 'Certo. Há uma taverna no fim desta trilha.'],
+    ['duda', 'Por que não começou por aí?', 'chocada'],
+    ['narrador', 'Porque a trilha está escura. Três cogumelos mágicos precisam acordar primeiro.'],
+    ['duda', 'Eu também precisava dormir mais e ninguém respeitou.'],
+  ],
+  chegaCarente: [
+    ['carente', 'MIAAAAAU!', 'meow'],
+    ['duda', 'QUE SUSTO.', 'chocada'],
+    ['narrador', 'A {carente} parece ter encontrado alguém disposto a lhe dar atenção.'],
+    ['carente', 'Oi. Oi. Você pode ficar aqui comigo? Para sempre? Só um pouquinho?'],
+  ],
+  carinhoOferta: ['duda', 'Eu tô com pressa, {carente}...', 'tedio'],
+  carinhoOpcoes: ['Só um carinho', 'Ignorar a gata'],
+  ignorada: [
+    ['carente', '...', 'sad'],
+    ['carente', 'Entendi. Não sou importante.', 'sad'],
+    ['narrador', 'A floresta inteira parou para julgar você.'],
+    ['duda', 'Tá bom! Vem cá.', 'tedio'],
+  ],
+  depoisCarinho: [
+    ['carente', 'Agora somos melhores amigas. Eu vou junto.', 'happy'],
+    ['duda', 'Ninguém te convidou.', 'neutra'],
+    ['narrador', 'A Duda disse isso fazendo mais um carinho.'],
+  ],
+  carentePet: [
+    [['carente', 'Prrrrrr. Você demorou onze segundos.', 'happy']],
+    [['carente', 'Mais um. O último. Eu juro.', 'happy'], ['narrador', 'Não era o último.']],
+    [['carente', 'Já pensou em desistir do tesouro e só ficar aqui?', 'happy']],
+    [['carente', 'Prrrrrrrrrr.', 'happy']],
+  ],
+  arbusto: [
+    [['narrador', 'Você ouviu alguma coisa.'], ['antissocial', '...'], ['narrador', 'Aquela era a {antissocial}. Ela viu você. Não gostou.'], ['duda', 'Finalmente alguém sensato.', 'neutra']],
+    [['narrador', 'O arbusto está vazio. Há apenas um leve cheiro de desprezo.']],
+    [['narrador', 'É um arbusto. Dê espaço a ele.']],
+  ],
+  antissocial: [
+    [['duda', 'Oi, bichinha. Posso fazer carinho?', 'neutra'], ['antissocial', 'Não.'], ['narrador', 'A {antissocial} decidiu que sua presença já foi tolerada por tempo suficiente.']],
+    [['antissocial', 'Eu já tinha saído de lá por sua causa.'], ['duda', 'Respeito.', 'neutra']],
+  ],
+  arvore: [
+    [['narrador', 'Uma árvore muito velha. Provavelmente sabe mais sobre você do que deveria.'], ['duda', 'Ela tá me olhando?', 'chocada'], ['narrador', 'Há oitocentos anos. Você é o ponto alto da semana dela.']],
+    [['narrador', 'A árvore piscou. Ninguém vai acreditar em você.']],
+    [['narrador', 'A árvore perguntou se você anda comendo direito.'], ['duda', 'Até a árvore.', 'tedio']],
+  ],
+  cogumelos: [
+    [['narrador', 'O primeiro cogumelo acordou! Não coma isso.'], ['duda', 'Eu não ia comer.', 'neutra'], ['narrador', 'Você cheirou.']],
+    [['narrador', 'O segundo cogumelo acordou. Ele também está irritado. Vocês se entenderiam.']],
+    [['narrador', 'O terceiro! A trilha inteira se acende.'], ['narrador', 'Lá no fim, a taverna acabou de abrir.'], ['duda', 'Isso sim é magia.', 'comida']],
+  ],
+  cogumeloAceso: [['narrador', 'Continua luminoso. Continua proibido comer.'], ['duda', 'Você fala isso como se eu fosse tentar.', 'tedio']],
+  olhos: [
+    [['misterio', '...'], ['duda', 'Tem alguma coisa ali.', 'chocada'], ['narrador', 'Uma criatura suspeita. Ela parecia querer lhe dizer algo.'], ['duda', 'Que mande carta.']],
+    [['narrador', 'Só escuridão e um papelzinho amassado no chão. Provavelmente nada.']],
+  ],
+  coruja: [
+    [['narrador', 'Uma coruja. Símbolo de sabedoria.'], ['narrador', 'Ela pediu para não ser incomodada.']],
+    [['narrador', 'A coruja virou a cabeça para o outro lado. Inteira.']],
+    [['narrador', 'A coruja disse uma palavra que corujas não deveriam conhecer.'], ['duda', 'Gostei dela.', 'feliz']],
+    [['narrador', 'A coruja está fingindo ser um galho.']],
+  ],
+  placa: [['narrador', 'A placa diz: "Taverna do Osvaldo. Comida boa. Perguntas, não."'], ['duda', 'Meu tipo de lugar.', 'feliz']],
+  portaFechada: [['narrador', 'A taverna só abre quando a trilha está iluminada.'], ['narrador', 'Faltam cogumelos para acordar.'], ['duda', 'Vou bater na porta até abrir.'], ['narrador', 'Não vai.']],
+  pegadas: [['narrador', 'Pegadas de gato. Elas vão, voltam e terminam numa pose de superioridade.']],
+  dica: {
+    gata: ['narrador', 'Siga pela trilha para a direita. Alguém barulhento está prestes a encontrar você.'],
+    cogumelos: ['narrador', 'Procure os cogumelos apagados na beira da trilha. Arraste o dedo para olhar em volta.'],
+    saida: ['narrador', 'A taverna está aberta no fim da trilha, à direita. Estou surpreso por você precisar de dica para isso.'],
+  },
+};

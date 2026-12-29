@@ -1,0 +1,71 @@
+/* Animações dos personagens. Só transform/opacity, para o Safari usar a GPU. */
+.head, .ear, .pupil, .eye-open, .breath, .talk, .flame, .look, .leg, .tail, .knead, .steam, .bubbles, .beast-paper, .toad-mug, .duda-hood, .duda-cloak, .wave-arm { transform-box: fill-box; transform-origin: 50% 50%; }
+.leg, .tail, .wave-arm { transform-box: view-box; }
+svg { display: block; overflow: visible; }
+
+/* Olhos */
+.eye-shut, .eye-happy, .lid-angry, .tear, .blush, .mouth-open, .asleep .eye-open { opacity: 0; }
+.asleep .eye-shut { opacity: 1; }
+.eye-open { animation: blink 4.6s infinite; }
+.pupil, .look { transform: translate(var(--lx, 0px), var(--ly, 0px)); transition: transform .25s ease-out; }
+.is-loner .lid-angry { opacity: 1; }
+.is-needy .blush { opacity: .4; }
+.shut .eye-open, .cat-sleep .eye-open { opacity: 0; }
+.shut .eye-shut, .cat-sleep .eye-shut { opacity: 1; }
+.happy .eye-open, .happy .lid-angry { opacity: 0; }
+.happy .eye-happy, .happy .blush { opacity: 1; }
+.sad .tear { opacity: 1; animation: tear 1.6s infinite; }
+.sad .ear-l { transform: rotate(-22deg); } .sad .ear-r { transform: rotate(22deg); }
+.meow .mouth-open { opacity: 1; } .meow .mouth-shut { opacity: 0; }
+.annoyed .ear-l { transform: rotate(-26deg) translateY(4px); animation: none; } .annoyed .ear-r { transform: rotate(26deg) translateY(4px); animation: none; }
+@keyframes blink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.06); } }
+@keyframes tear { 0% { transform: translateY(0); opacity: 0; } 30% { opacity: 1; } 100% { transform: translateY(14px); opacity: 0; } }
+
+/* Corpo */
+.breath { transform-origin: 50% 100%; animation: breathe 3.4s ease-in-out infinite; }
+.cat-sleep .breath, .asleep .breath { animation-duration: 4.8s; }
+.cat-svg .tail { animation: tail 2.8s ease-in-out infinite; }
+.annoyed .tail { animation-duration: .7s; }
+.ear { transform-origin: 50% 100%; }
+.ear-r { animation: ear 5.3s infinite; }
+.cat-sit .head { animation: headtilt 7s ease-in-out infinite; transform-origin: 50% 90%; }
+.knead { transform-origin: 50% 100%; animation: knead 1.3s ease-in-out infinite; } .knead.k2 { animation-delay: -.65s; }
+.happy .knead { animation-duration: .7s; }
+@keyframes breathe { 50% { transform: scale(1.012, 1.03); } }
+@keyframes tail { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(10deg); } }
+@keyframes ear { 0%, 90%, 100% { transform: rotate(0); } 93% { transform: rotate(9deg); } 96% { transform: rotate(-4deg); } }
+@keyframes headtilt { 0%, 40%, 100% { transform: rotate(0); } 55%, 80% { transform: rotate(5deg); } }
+@keyframes knead { 50% { transform: scaleY(.82); } }
+
+.walking .leg { animation: step .46s ease-in-out infinite; }
+.walking .leg-b { animation-delay: -.23s; }
+@keyframes step { 0%, 100% { transform: rotate(17deg); } 50% { transform: rotate(-17deg); } }
+
+/* Duda */
+.ex { opacity: 0; } [data-mood="irritada"] .ex-irritada, [data-mood="neutra"] .ex-neutra, [data-mood="tedio"] .ex-tedio, [data-mood="feliz"] .ex-feliz, [data-mood="chocada"] .ex-chocada, [data-mood="comida"] .ex-comida { opacity: 1; }
+.duda-lantern { opacity: 0; transition: opacity .8s; } .has-lantern .duda-lantern { opacity: 1; }
+.duda-cloak { transform-origin: 50% 100%; animation: breathe 3s ease-in-out infinite; }
+.duda-hood { animation: none; }
+.duda.walking .duda-cloak { animation: waddle .46s ease-in-out infinite; }
+@keyframes waddle { 0%, 100% { transform: rotate(-1.8deg); } 25%, 75% { transform: translateY(-5px); } 50% { transform: rotate(1.8deg); } }
+
+/* Demais personagens */
+.talk { transform-origin: 50% 0; }
+.talking .talk { animation: talk .24s ease-in-out infinite alternate; }
+@keyframes talk { from { transform: scaleY(1); } to { transform: scaleY(1.6); } }
+.toad-mug { transform-origin: 0 100%; animation: toast 5s ease-in-out infinite; }
+@keyframes toast { 0%, 60%, 100% { transform: rotate(0); } 75%, 85% { transform: rotate(-9deg); } }
+.beast-paper { animation: paper 1.4s ease-in-out infinite; transform-origin: 0 50%; }
+@keyframes paper { 50% { transform: rotate(-8deg); } }
+.waving .wave-arm { animation: wave .7s ease-in-out infinite alternate; }
+@keyframes wave { from { transform: rotate(-105deg); } to { transform: rotate(-135deg); } }
+
+/* Objetos vivos */
+.flame { transform-origin: 50% 100%; animation: flame .9s ease-in-out infinite; }
+.flame:nth-of-type(2n) { animation-duration: 1.13s; animation-delay: -.4s; } .flame:nth-of-type(3n) { animation-duration: .77s; animation-delay: -.2s; }
+@keyframes flame { 0%, 100% { transform: scale(1) skewX(0); } 25% { transform: scale(.93, 1.09) skewX(3deg); } 60% { transform: scale(1.06, .93) skewX(-4deg); } }
+.steam { animation: steam 3s ease-in-out infinite; }
+@keyframes steam { 0% { transform: translateY(8px); opacity: 0; } 50% { opacity: 1; } 100% { transform: translateY(-12px); opacity: 0; } }
+.bubbles { animation: steam 2.4s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) { .cat-svg *, .npc-svg *, .duda-svg *, .flame, .steam, .bubbles { animation-duration: 0s !important; animation: none !important; } }

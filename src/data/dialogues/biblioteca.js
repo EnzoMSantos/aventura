@@ -1,0 +1,78 @@
+export default {
+  chegada: [
+    ['narrador', 'A Biblioteca Esquecida. Ninguém pisa aqui há trezentos anos.'],
+    ['duda', 'Tem livro até o teto. Eu posso morar aqui?', 'chocada'],
+    ['narrador', 'É a primeira vez que você demonstra entusiasmo.'],
+    ['duda', 'Não acostuma.', 'neutra'],
+    ['narrador', 'O mapa fala de um livro especial, escondido em algum lugar. O catálogo, naquela mesa, deve ajudar.'],
+  ],
+  catalogo: [
+    ['narrador', 'O catálogo diz: "O livro que você procura dorme lá no alto, embaixo de alguém que não quer ser incomodada."'],
+    ['duda', 'Eu também não queria ser incomodada e olha eu aqui.'],
+  ],
+  catalogoDepois: [['narrador', '"...lá no alto, embaixo de alguém que não quer ser incomodada." Eu tenho uma suspeita. Ela tem quatro patas e nenhuma paciência.']],
+  altaDemais: [['narrador', 'Lá em cima da estante, a {antissocial} dorme. Em cima de um livro que brilha.'], ['duda', 'Claro que é ela.', 'tedio'], ['narrador', 'Alto demais para alcançar daqui. Uma escada resolveria.']],
+  escada: [['narrador', 'A escada desliza até a estante com um rangido que acordaria qualquer um.'], ['narrador', 'Menos ela. Ela está fingindo.']],
+  escadaDepois: [['narrador', 'A escada já está no lugar. Agora falta coragem. E uma gata a menos.']],
+  tentativa: [
+    ['duda', 'Oi. Eu só preciso desse livro aí...', 'neutra'],
+    ['antissocial', 'Não.'],
+    ['duda', 'É rapidinho.', 'neutra'],
+    ['antissocial', 'Não.'],
+  ],
+  patada: [['duda', 'ELA BATEU NA MINHA FALA!', 'chocada'], ['narrador', 'Ela não vai sair por educação. Talvez saia por irritação.'], ['narrador', 'Conheço uma gata que ronrona muito, muito alto.']],
+  tentativaDepois: [['antissocial', 'Zzz.'], ['narrador', 'Ela está fazendo "zzz" com a boca. Procure uma gata barulhenta.']],
+  ronronar: [
+    ['carente', 'PRRRRRRRRRRRRRRRRRRRRR.', 'happy'],
+    ['narrador', 'As janelas tremem. Um livro de poesia se fecha sozinho.'],
+    ['antissocial', '...'],
+    ['antissocial', 'Eu odeio todo mundo que mora aqui.'],
+  ],
+  conflito: [
+    ['narrador', 'Uma amizade muito bonita. Principalmente porque, aparentemente, só uma das partes concorda.'],
+    ['narrador', 'E o livro caiu! Ali, no chão.'],
+  ],
+  paginas: [
+    'Existem histórias sobre reinos distantes, criaturas extraordinárias e jornadas impossíveis. E sobre gente comum, que atravessa o mundo reclamando do caminho.',
+    'Algumas são tão boas que fazem a gente desejar que aquele mundo existisse. E ler mais devagar quando faltam poucas páginas.',
+    'Talvez seja por isso que certas aventuras não terminam quando fechamos o livro. Elas só mudam de lugar. A sua, por exemplo, continua atrás da estante da direita.',
+  ],
+  depoisLivro: [
+    ['duda', '...', 'neutra'],
+    ['narrador', 'Você está emocionada?'],
+    ['duda', 'É a poeira.', 'tedio'],
+    ['narrador', 'Claro. Atrás da estante da direita acaba de surgir uma passagem.'],
+  ],
+  vo: [
+    [['narrador', 'O {vo} chegou antes. E está dormindo.'], ['vo', 'Não tô dormindo. Tô descansando os olhos.'], ['duda', 'O livro tá de cabeça pra baixo, vô.', 'neutra'], ['vo', 'É assim que eu gosto.']],
+    [['vo', 'Zzz... mais um pratinho... zzz...']],
+    [['vo', 'Lê uma parte pra mim depois? Eu escuto de olho fechado.'], ['duda', 'Leio, vô.', 'feliz']],
+  ],
+  carenteAntes: [
+    [['carente', 'Livro, livro, livro. E eu? Sou um livro? Me abre no meio e coça.', 'happy']],
+    [['carente', 'Eu li um livro uma vez. Deitei nele inteiro.', 'happy']],
+    [['carente', 'Prrrr. Página um: eu.', 'happy']],
+  ],
+  volume: [
+    ['narrador', 'O último volume de uma saga enorme. O marcador está pertinho do fim.'],
+    ['duda', 'Não me conta NADA.', 'chocada'],
+    ['narrador', 'Eu só ia dizer que...'],
+    ['duda', 'NADA.'],
+  ],
+  telescopio: [['narrador', 'Você espia pelo telescópio. A lua acena.'], ['narrador', 'Ela pediu para avisar que hoje é só figurante. Alguém tinha que descansar.']],
+  globo: [
+    [['narrador', 'Um globo de um mundo que não existe. Metade dele é "perigo", a outra metade é "perigo, mas com lanchonete".'], ['duda', 'Quero morar na segunda.', 'feliz']],
+    [['narrador', 'Você girou o mundo. Alguém lá embaixo ficou enjoado.']],
+  ],
+  grito: [['narrador', 'Seção de terror. Este livro está rosnando.'], ['duda', 'Que fofo.', 'feliz'], ['narrador', 'Você abriu. Ele gritou. Você gritou de volta.'], ['narrador', 'Ele pediu desculpas e voltou para a prateleira.']],
+  olhos: [['misterio', 'Senhora Duda? É sobre uma entrega...'], ['duda', 'Shhh. É uma biblioteca.'], ['misterio', '(sussurrando) ...desculpa.'], ['narrador', 'A criatura suspeita saiu na ponta das patas.']],
+  portaFechada: [['narrador', 'Uma estante como as outras. Só que faz uma corrente de ar muito suspeita.']],
+  dica: {
+    catalogo: ['narrador', 'Comece pelo catálogo, o livrão aberto em cima da mesa.'],
+    gata: ['narrador', 'O livro está debaixo da {antissocial}, no alto da estante à direita. Tente chegar até ela.'],
+    escada: ['narrador', 'Há uma escada com rodinhas perto da estante. Rodinhas servem para isso.'],
+    ronronar: ['narrador', 'Faça carinho na {carente}. Ela ronrona como um trovão, e a {antissocial} odeia trovão.'],
+    livro: ['narrador', 'O livro brilhante caiu no chão, perto da estante. Está literalmente brilhando.'],
+    saida: ['narrador', 'A passagem está aberta atrás da última estante, à direita.'],
+  },
+};

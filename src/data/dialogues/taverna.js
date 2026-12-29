@@ -1,0 +1,77 @@
+export default {
+  chegada: [
+    ['narrador', 'Você veio até aqui em busca de um tesouro lendário.'],
+    ['duda', 'Tem comida?', 'comida'],
+    ['narrador', 'Estamos falando de um tesouro ancestral.'],
+    ['duda', 'Então não.', 'tedio'],
+    ['vo', '{duda}! Minha neta!'],
+    ['duda', 'Vô?! O que o senhor tá fazendo numa taverna mágica?', 'chocada'],
+    ['vo', 'Jantando, ué. Aqui a porção é boa. Você já comeu?'],
+    ['narrador', 'Pela primeira vez hoje, alguém fez a pergunta certa.'],
+  ],
+  osvaldo: [
+    [
+      ['osvaldo', 'Croac. Bem-vinda à Taverna do Osvaldo. Eu sou o Osvaldo.'],
+      ['duda', 'Você tem um mapa do tesouro?', 'neutra'],
+      ['osvaldo', 'Tenho. Tô usando de toalha. Tá embaixo da comida daquela mesa.'],
+      ['duda', 'Então, para pegar o mapa...', 'chocada'],
+      ['osvaldo', 'Tem que comer tudo. Desculpa o transtorno.'],
+      ['duda', 'Melhor missão da minha vida.', 'comida'],
+    ],
+    [['osvaldo', 'O mapa continua embaixo da comida. A comida continua em cima do mapa. É um sistema.']],
+    [['osvaldo', 'Meu pai era sapo. Meu avô era sapo. Eu tentei ser contador, mas não deu.'], ['duda', 'Entendo.', 'tedio']],
+  ],
+  osvaldoDepois: [['osvaldo', 'Você limpou a mesa em tempo recorde. Vou botar sua foto na parede.'], ['duda', 'Bota do meu lado bom. O que tá comendo.', 'feliz']],
+  comidas: {
+    pao: [['narrador', 'Um pão quentinho. Nenhum enigma. Só pão.'], ['duda', 'Viu? Não precisa complicar tudo.', 'feliz']],
+    torta: [['narrador', 'Uma torta inteira. Serve oito pessoas.'], ['duda', 'Ou uma pessoa com foco.', 'comida']],
+    ensopado: [['narrador', 'Ensopado da casa. Você quer saber o que tem dentro?'], ['duda', 'Não.'], ['narrador', 'Sábia decisão.']],
+    uvas: [['narrador', 'Uvas. Reis eram alimentados assim, deitados.'], ['duda', 'Eu aceito esse cargo.', 'comida']],
+  },
+  primeiraMordida: [['vo', 'Isso! Come mais um pouquinho. Saco vazio não para em pé.'], ['narrador', 'O {vo} diz isso desde sempre. Vai dizer para sempre.']],
+  mesaLimpa: [
+    ['narrador', 'Você encontrou uma quantidade preocupante de comida. E acabou com ela.'],
+    ['duda', 'Agora sim. O que era mesmo? Tesouro?', 'feliz'],
+    ['narrador', 'Inacreditável. Ela está quase cooperando.'],
+    ['narrador', 'O mapa está ali, em cima da mesa. Com um pouco de molho.'],
+  ],
+  mapa: [
+    ['narrador', 'O mapa leva a uma biblioteca esquecida, onde um livro sabe o caminho do tesouro.'],
+    ['duda', 'Um tesouro com livro no meio? Começou a ficar bom.', 'feliz'],
+    ['vo', 'Vai, minha filha. Eu alcanço você lá. Vou só pagar a conta e dar uma descansadinha.'],
+  ],
+  vo: [
+    [['vo', 'Quer que eu faça um prato pra você levar?'], ['duda', 'Vô, eu tô numa aventura.', 'neutra'], ['vo', 'Por isso mesmo. Aventura de barriga vazia não dá.']],
+    [['vo', 'Esse sapo cobrou barato. Conheço ele faz tempo.'], ['narrador', 'O {vo} conhece todo mundo. É assim em qualquer reino.']],
+    [['vo', 'Peraí que eu tenho uma coisa pra você aqui no bolso...'], ['vo', 'Uma balinha! Não conta pra ninguém.'], ['duda', 'Vô...', 'feliz']],
+    [['vo', 'Se esfriar, me avisa. Eu trouxe um casaco a mais.']],
+  ],
+  bebida: [
+    [['narrador', 'Uma bebida misteriosa. A procedência é questionável.'], ['duda', 'Só um pouquinho.', 'neutra']],
+    [['narrador', 'De novo? O cenário ainda nem parou de girar.'], ['duda', 'Quem gira é ele. Eu tô ótima.', 'feliz']],
+    [['narrador', 'Osvaldo trocou a garrafa por água com corante. É para o seu bem.']],
+  ],
+  bebidaDepois: [['duda', 'Tá tudo... ondulado.', 'feliz'], ['narrador', 'E ela está sorrindo. Registre-se nos autos.']],
+  caldeirao: [
+    [['narrador', 'Você não sabe o que tem aqui dentro. Talvez seja melhor continuar assim.'], ['duda', 'Ele acabou de olhar pra mim.', 'chocada'], ['narrador', 'Eu avisei.']],
+    [['narrador', 'O ensopado quer saber se você vem sempre aqui.'], ['duda', 'Não respondo comida.', 'tedio']],
+  ],
+  barril: [['narrador', 'Atrás do barril há um queijo, um bilhete e uma culpa.'], ['narrador', 'O bilhete diz: "Se você achou, metade é sua. Ass.: O."']],
+  olhos: [['misterio', 'Psst. Moça. Assina aqui rapid...'], ['duda', 'Não quero comprar nada.'], ['misterio', '...'], ['narrador', 'A criatura suspeita suspirou e foi embora com um papelzinho na mão.']],
+  carente: [
+    [['carente', 'Você cheira a torta. Eu te amo mais agora.', 'happy']],
+    [['carente', 'Tem lugar no seu colo? Eu já fui. Obrigada.', 'happy']],
+    [['carente', 'O calorzinho da lareira é bom. Mas não faz carinho.', 'happy']],
+  ],
+  antissocial: [
+    [['antissocial', 'Desce daí você.'], ['duda', 'Eu tô no chão.', 'neutra'], ['antissocial', 'Então desce mais.']],
+    [['narrador', 'A {antissocial} olhou bem nos seus olhos enquanto derrubava a caneca. Foi pessoal.']],
+    [['antissocial', 'Aquele seu diário ali em cima da tela. Eu odeio ele.']],
+  ],
+  portaFechada: [['narrador', 'Você ainda não tem o mapa. E, sejamos honestos, ainda há comida na mesa.']],
+  dica: {
+    comer: ['narrador', 'O mapa está embaixo da comida, na mesa à esquerda. Coma tudo. Nunca dei uma dica tão fácil.'],
+    mapa: ['narrador', 'O mapa ficou em cima da mesa vazia. Pegue antes que alguém lamba.'],
+    saida: ['narrador', 'A porta com um livro entalhado, à direita, leva à biblioteca.'],
+  },
+};

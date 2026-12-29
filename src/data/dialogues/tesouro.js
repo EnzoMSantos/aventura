@@ -1,0 +1,75 @@
+export default {
+  chegada: [
+    ['narrador', 'A sala do tesouro. Depois de tudo o que passamos.'],
+    ['duda', 'Tem ouro até o teto.', 'chocada'],
+    ['narrador', 'O ouro é cenário. O tesouro de verdade está no baú.'],
+    ['duda', 'Tem uma gata em cima do baú.', 'tedio'],
+    ['narrador', 'Claro que tem.'],
+  ],
+  sai: [
+    ['duda', 'Licença. É o meu tesouro.', 'neutra'],
+    ['antissocial', '...'],
+    ['antissocial', 'Só porque você pediu com cara de brava.'],
+    ['narrador', 'Isso foi respeito. Da {antissocial}. Eu preciso me sentar.'],
+  ],
+  batidas: [
+    [['narrador', 'O baú tremeu. Ele não vê visita há muito tempo.']],
+    [['narrador', 'A trava está cedendo! Mais uma vez!'], ['duda', 'ABRE.']],
+  ],
+  parabens: [
+    ['narrador', 'Parabéns!'],
+    ['narrador', 'Depois de enfrentar perigos inimagináveis, explorar lugares proibidos e sobreviver às duas criaturas mais problemáticas deste reino...'],
+    ['narrador', 'Você finalmente encontrou o tesouro.'],
+  ],
+  anuncio: 'Você ganhou um docinho!',
+  reacao: [
+    ['duda', '...', 'chocada'],
+    ['duda', 'Um docinho.', 'chocada'],
+    ['narrador', 'Sim. Um docinho de verdade.'],
+    ['duda', 'MELHOR. TESOURO. DO MUNDO.', 'comida'],
+  ],
+  gervasio: [
+    ['gervasio', 'SENHORA DUDA! Finalmente!'],
+    ['duda', 'A criatura suspeita!', 'chocada'],
+    ['gervasio', 'Gervásio, entregas. Eu tô atrás da senhora desde a FLORESTA.'],
+    ['gervasio', 'Era só pra assinar o recibo do docinho.'],
+    ['narrador', 'Então toda a aventura foi...'],
+    ['gervasio', 'Desnecessária. Completamente.'],
+    ['duda', 'Me dá esse papel.', 'tedio'],
+  ],
+  cena: [
+    ['vo', 'Achou o tesouro, minha filha?'],
+    ['duda', 'Achei, vô. É um docinho.', 'feliz'],
+    ['vo', 'Eu sabia que a minha neta ia conseguir. Guarda um pedacinho pra mim?'],
+    ['duda', '...', 'tedio'],
+    ['duda', 'Um pedacinho PEQUENO.', 'feliz'],
+    ['carente', 'Eu ajudei! Eu ajudei muito! Carinho de comemoração!', 'happy'],
+    ['antissocial', 'Eu não odiei hoje.'],
+    ['narrador', 'Isso foi praticamente uma declaração.'],
+  ],
+  final: {
+    titulo: 'Fim. Mais ou menos.',
+    linhas: [
+      'Fiz essa pequena aventura pensando em você: na sua fome, na sua paciência curta, nos seus livros e nas suas duas gatas problemáticas.',
+      'Espero que tenha gostado. O docinho é de verdade e está esperando você vir buscar comigo. ♡',
+    ],
+  },
+  moeda: [['narrador', 'A moeda felina. Ainda vale mais que você e eu.']],
+  carente: [
+    [['carente', 'Todo esse ouro e ninguém fez carinho em mim há dois minutos.', 'happy']],
+    [['carente', 'Você é o meu tesouro. Pode chorar. Mas continua o carinho.', 'happy']],
+  ],
+  antissocial: [
+    [['antissocial', 'A aventura acabou. Você pode ir.'], ['duda', 'Também gosto de você.', 'feliz'], ['antissocial', 'Não espalha.']],
+    [['antissocial', '...'], ['narrador', 'Ela piscou devagar. Em gato, isso quer dizer muita coisa. Ela vai negar.']],
+  ],
+  vo: [[['vo', 'Já comeu hoje?'], ['duda', 'Vô, eu comi uma mesa inteira.', 'feliz'], ['vo', 'Então só mais um pouquinho.']], [['vo', 'Vamos pra casa? Eu levo a sacola.']]],
+  gervasioDepois: [['gervasio', 'Avalie minha entrega. Cinco patas, por favor.']],
+  bauDepois: ['Ver o cartão do docinho', 'Só admirar'],
+  bauPergunta: ['narrador', 'O baú continua aberto e com cheirinho de chocolate.'],
+  dica: {
+    gata: ['narrador', 'O tesouro está no baú. A {antissocial} está em cima do baú. Vocês vão ter que conversar.'],
+    bau: ['narrador', 'Toque no baú. Com vontade. Mais de uma vez.'],
+    fim: ['narrador', 'Você já ganhou. Agora é só passear, fazer carinho e lembrar de buscar o docinho.'],
+  },
+};

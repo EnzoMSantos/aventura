@@ -1,0 +1,49 @@
+:root {
+  --noite: #0d0a1c; --marinho: #161a3a; --roxo: #2b1d4a; --violeta: #6d549b;
+  --madeira: #54291d; --ouro: #d8a650; --ouro-claro: #ffe3a3; --creme: #f6e8c9; --prata: #cfc9e2; --rosa: #f3a3b7; --tinta: #2b1a2a;
+  --titulo: 'Almendra', 'Palatino', serif; --texto: 'Alegreya Sans', 'Avenir Next', system-ui, sans-serif;
+  --st: env(safe-area-inset-top, 0px); --sb: env(safe-area-inset-bottom, 0px); --sl: env(safe-area-inset-left, 0px); --sr: env(safe-area-inset-right, 0px);
+}
+* { box-sizing: border-box; margin: 0; -webkit-tap-highlight-color: transparent; }
+html, body { height: 100%; overflow: hidden; overscroll-behavior: none; background: var(--noite); }
+body { position: fixed; inset: 0; font: 500 18px/1.35 var(--texto); color: var(--creme); -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-text-size-adjust: 100%; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; touch-action: manipulation; }
+h1, h2, h3, strong { font-family: var(--titulo); font-weight: 700; }
+#app { position: fixed; top: 0; left: 0; width: 100%; height: 100vh; height: 100dvh; overflow: hidden; }
+#stage, #fx, #transition { position: absolute; inset: 0; width: 100%; height: 100%; }
+#stage { z-index: 1; touch-action: none; overflow: hidden; }
+#fx { z-index: 2; pointer-events: none; }
+#hud { z-index: 4; } #dialogue { z-index: 5; } #transition { z-index: 6; pointer-events: none; } #overlay { z-index: 7; }
+#transition.behind { z-index: 0; }
+#dialogue, #overlay { position: absolute; inset: 0; pointer-events: none; }
+:focus-visible { outline: 3px solid var(--ouro-claro); outline-offset: 3px; border-radius: 10px; }
+.modal:focus { outline: none; }
+.moving #hud, .moving #dialogue { pointer-events: none; }
+
+/* Cena */
+.scene { position: absolute; inset: 0; overflow: hidden; }
+.rig, .world { position: absolute; inset: 0 auto auto 0; }
+.rig { will-change: transform; }
+.world { width: 0; height: 1000px; transform-origin: 0 0; }
+.layer { position: absolute; top: 0; left: 0; height: 1000px; pointer-events: none; will-change: transform; }
+.layer > canvas, .layer > svg { display: block; width: 100%; height: 100%; }
+.actor { position: absolute; top: 0; left: 0; width: 0; height: 0; pointer-events: none; }
+.actor svg { pointer-events: none; max-width: none; }
+.flip, .art { position: absolute; top: 0; left: 0; display: block; }
+.hot .hit { position: absolute; pointer-events: auto; border-radius: 24px; }
+.hot:focus-visible { outline: none; } .hot:focus-visible .hit { outline: 4px solid var(--ouro-claro); }
+.hot.off .hit, .hot.off .spark { display: none; }
+.spark { position: absolute; width: 34px; height: 34px; margin: -17px; pointer-events: none; animation: spark 3.1s ease-in-out infinite; }
+.locked .spark { visibility: hidden; }
+@keyframes spark { 0%, 45%, 100% { transform: scale(0) rotate(0); opacity: 0; } 65% { transform: scale(1.15) rotate(45deg); opacity: 1; } 85% { transform: scale(.5) rotate(90deg); opacity: .5; } }
+.balloon { position: absolute; left: 0; transform: translate(-50%, -100%); padding: 6px 18px 8px; font: 700 30px/1.1 var(--texto); color: var(--tinta); background: var(--creme); border-radius: 22px; white-space: nowrap; pointer-events: none; z-index: 5; }
+.balloon::after { content: ''; position: absolute; left: 50%; bottom: -12px; border: 9px solid transparent; border-top-color: var(--creme); border-bottom: 0; margin-left: -9px; border-width: 13px 9px 0; }
+.heart { position: absolute; pointer-events: none; }
+.light { position: absolute; pointer-events: none; opacity: var(--a); }
+.flicker { animation: flicker 2.3s ease-in-out infinite; } .glowing { animation: glowing 5s ease-in-out infinite; }
+@keyframes flicker { 0%, 100% { opacity: var(--a); transform: scale(1); } 20% { opacity: calc(var(--a) * .8); transform: scale(.97); } 45% { opacity: calc(var(--a) * 1.12); transform: scale(1.03); } 70% { opacity: calc(var(--a) * .87); } }
+@keyframes glowing { 50% { opacity: calc(var(--a) * .6); } }
+.fog { position: absolute; left: -900px; width: 4200px; pointer-events: none; animation: fog linear infinite; background: radial-gradient(ellipse 420px 50% at 15% 50%, var(--c), transparent), radial-gradient(ellipse 560px 42% at 38% 60%, var(--c), transparent), radial-gradient(ellipse 480px 50% at 62% 42%, var(--c), transparent), radial-gradient(ellipse 520px 45% at 86% 55%, var(--c), transparent); }
+@keyframes fog { from { transform: translateX(-420px); } 50% { transform: translateX(420px); } to { transform: translateX(-420px); } }
+
+@media (prefers-reduced-motion: reduce) { .fog, .light, .spark { animation: none; } .spark { opacity: .8; transform: scale(.7); } }
